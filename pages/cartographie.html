@@ -11,8 +11,9 @@
 </head>
 <body>
   <header>
+    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png" alt="logo" class="logo">
     <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <nav aria-label="Menu principal" class="menu-deroulant">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
@@ -25,8 +26,40 @@
     </nav>
   </header>
 
+  <div class="baniere2">
+<h1>Cartographie</h1>
+<ol>
+  <li>Preparer la zone et planifier le vol</li>
+  <li>capturer les images sur le terrain</li>
+  <li>produire la carte et faire les calculs </li>
+</ol>
+  </div>
+
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+   <div class="etape5">
+      <h2>Preparer la zone et planifier le vol</h2>
+      <p>Réglementation et météo : Vérifier les autorisations de vol, l'absence de pluie et un vent faible.
+Sécurité et obstacles : Repérer arbres et câbles pour fixer l'altitude de retour du plus haut obstacle, et choisir une aire de décollage plane et dégagée.
+Tracé de la mission : Délimiter la parcelle sur le logiciel et découper la zone selon l'autonomie des batteries
+Paramètres de prise de vue : Régler l'altitude selon la résolution voulue 
+Check-list matériel : Contrôler les batteries (100%), la carte SD vide, l'état des hélices et l’etat du GPS</p>
+    </div>
+
+     <div class="etape6">
+      <h2>capturer les images sur le terrain</h2>
+      <p>Vérification finale avant décollage : Confirmer le Home Point le point de lancement auquelles ils revients en cas de  perte de signale et lancer la mission.
+Gestion des changements de batterie : Faire revenir le drone avant d'atteindre la réserve prévue 10%, changer la batterie sans couper l'alimentation de l’application.
+Contrôle des images après l'atterrissage : Vérifier sur la carte SD que les photos ont bien été enregistrées, qu'elles sont nettes, bien exposées et que le nombre de clichés correspond à la zone couverte avant de quitter la parcelle.</p>
+<img src="" alt="">
+    </div>
+
+     <div class="etape7">
+      <h2>produire la carte et faire les calculs</h2>
+      <p>Traitement photogrammétrique (assemblage) : Importer l'ensemble des clichés QGIS
+Génération des produits cartographiques : Produire une carte en fonction des images du satellitte puis géoreferencer notre images du satellite
+Calibrage et précision : Intégrer les coordonnées des points de contrôle au sol pour garantir une précision centimétrique lors des superpositions.
+Calculs agronomiques et spatiaux : Mesurer exactement les surfaces réelles( en se rendant dans la calculatrice $area)</p>
+    </div>
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :

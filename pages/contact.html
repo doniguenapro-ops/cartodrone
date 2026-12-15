@@ -11,8 +11,9 @@
 </head>
 <body>
   <header>
+    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png" alt="logo" class="logo">
     <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <nav aria-label="Menu principal" class="menu-deroulant">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -24,9 +25,26 @@
       </ul>
     </nav>
   </header>
+  <div class="baniere5">
+<h1>Contact</h1>
+<p>Un projet agricole à diagnostiquer, une étude pédologique ou une collaboration AgriTech ? Écrivez-nous directement.</p>
+  </div>
 
   <main>
-    <h1>Contact</h1>
+    <div class="ecrivez">
+      <form>
+        <label>Nom et prenoms</label><br>
+        <input type="text" id="nomprenom"><br><br>
+        <label>Adresse e-mail</label><br>
+        <input type="text" id="mail"><br><br>
+        <label>Votre  contact</label><br>
+        <input type="text" id="contact"><br><br>
+        <label>votre demande:</label><br>
+        <input type="text" id="demande"><br><br><br>
+        <button type="submit">Envoyer</button>
+      </form>
+    </div>
+
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,

@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com')
 /* =========================================================
    CartoDrone — feuille de style (À ÉCRIRE)
    Une seule feuille pour toutes les pages.
@@ -24,6 +25,52 @@
 
 
 /* ===== EN-TÊTE ET MENU ===== */
+
+body{
+  margin:0px;
+}
+header{
+  display: flex;
+  flex-direction: row;
+ 
+}
+
+.logo{
+  width:90px;
+  height: 69px;
+}
+
+
+.menu-deroulant ul{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 20px;
+  list-style: none;
+   margin-left: 300px;
+    background-color:#17161982;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+.menu-deroulant ul li a{
+  color: #E9FFE6;
+  text-decoration: none;
+  font-family: "Gurajada", sans-serif
+
+}
+
+.baniere1{
+  background-image:url(../images/R2.jpg);
+  height: 605px;
+  
+}
+
+
+
+
+
+
 
 
 /* ===== CONTENU ===== */
