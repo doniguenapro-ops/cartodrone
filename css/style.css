@@ -226,13 +226,467 @@ header{
   margin-top:290px;
   margin-left: 30px;}
 
+/*page de cartographie*/
+.baniere2{
+  background-image:url(../images/drone-mapping2.jpeg);
+  height: 650px;
+  position: relative;
+
+}
+.filtreb2{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
+
+}
+
+.baniere2 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:400px;
+  margin-left: 30px; 
+}
+
+.baniere2 ol{
+  position:absolute;
+  color:white;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-top:500px;
+  margin-left: 30px;
+  display:flex;
+  flex-direction: column;
+  gap:20px 
+
+}
+
+.etape5 h2{
+  color:#38BDF8;
+  font-size: 48px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px;
+
+}
+
+.etape5 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 30px;
+margin-top: -40px;
+}
+
+.etape6 h2{
+  color:#38BDF8;
+  font-size: 48px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px;
+
+}
+
+.etape6 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 30px;
+margin-top: -40px;
+}
+
+#img1{
+   width: 700px;
+   height:500px;
+   margin-left: 20px;
+}
+
+#img2{
+   width: 700px;
+   height:500px;
+   margin-left: 0px;
+}
+
+.etape7 h2{
+  color:#38BDF8;
+  font-size: 48px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px;
+
+}
+
+.etape7 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 30px;
+margin-top: -38px;
+}
+
+/*page 3*/
+
+.baniere3{
+  background-image:url(../images/fosse3.jpeg);
+  height: 650px;
+  position: relative;
+
+}
+.filtreb3{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
+
+}
+
+.baniere3 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:400px;
+  margin-left: 30px; 
+}
+
+.baniere3 ol{
+  position:absolute;
+  color:white;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-top:500px;
+  margin-left: 30px;
+  display:flex;
+  flex-direction: column;
+  gap:20px 
+
+}
+
+.etape8 h2{
+  color:#38BDF8;
+  font-size: 48px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px;
+
+}
+
+.etape8 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 30px;
+margin-top: -40px;
+}
+
+.etape9 h2{
+  color:#38BDF8;
+  font-size: 48px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px;
+
+}
+
+
+.etape91 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 100px;
+width: 600px;
+}
+
+.etape91 img{
+   width: 600px;
+   height:400px;
+   margin-left: 800px;
+   margin-top:-150px;
+}
+
+.etape92 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 800px;
+width: 600px;
+}
+
+.etape92 img{
+   width: 600px;
+   height:400px;
+   margin-left: 100px;
+   margin-top:-100px;
+}
+
+.etape93 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 100px;
+width: 600px;
+}
+
+.etape93 img{
+   width: 600px;
+   height:400px;
+   margin-left: 800px;
+   margin-top:-150px;
+}
+
+#p1{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 100px;
+}
+
+.etape10 h2{
+  color:#38BDF8;
+  font-size: 48px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px;
+
+}
+
+.etape10 p{
+  color:black;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-left: 30px;
+margin-top: -40px;
+}
+
+/*page de l'analyse*/
+.baniere4{
+  background-image:url(../images/télécharger2.webp);
+  height: 650px;
+  position: relative;
+
+}
+.filtreb3{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
+
+}
+
+.baniere3 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:400px;
+  margin-left: 30px; 
+}
+
+
+/*page de recommandation*/
+
+.baniere4{
+  background-image:url(../images/expert2.jpg);
+  height: 650px;
+  position: relative;
+
+}
+.filtreb4{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
+
+}
+
+.baniere4 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:400px;
+  margin-left: 30px; }
+
+  .baniere4 P{
+  position:absolute;
+  color:white;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-top:500px;
+  margin-left: 30px;
+  display:flex;
+  flex-direction: column;
+  gap:20px }
+
+
+     #h2choix{
+     color:black;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-left: 30px
+
+  }
+
+  .choisissez{
+    background-color:#0C7720;
+     width:1000px;
+    height: 100px;
+    margin-left: 250px;
+    border-radius: 30px;
+
+
+  }
+
+  #maÏs{
+     width:150px;
+    height: 30px;
+    margin-left: 30px;
+    margin-top:10px
+  }
+
+ #tomate{
+     width:150px;
+    height: 30px;
+  }
+
+   #manioc{
+     width:150px;
+    height: 30px;
+  }
+   #piment{
+     width:150px;
+    height: 30px;
+  }
+
+   #gombo{
+     width:150px;
+    height: 30px;
+  }
+
+   #aubergine{
+     width:150px;
+    height: 30px;
+  }
+
+   #riz{
+     margin-left: 30px;
+    margin-top:20px;
+     width:150px;
+    height: 30px;
+  }
+
+   #Cacao{
+     width:150px;
+    height: 30px;
+  }
+
+   #poivron{
+     width:150px;
+    height: 30px;
+  }
+
+   #morenga{
+     width:150px;
+    height: 30px;
+  }
+
+   #papaye{
+     width:150px;
+    height: 30px;
+  }
+
+  #concombre{
+     width:150px;
+    height: 30px;
+  }
+
+.b1{
+   width:400px;
+    height: 300px;
+    background-color:#0C7720 ;
+    border-radius: 50px;
+    margin-left: 150px;
+}
+
+.b1 p{
+  color:White;
+  font-size: 30px;
+  font-family: "Gurajada",sans-serif;
+margin-left: 50px;
+}
+
+#Reponse1{
+   width:300px;
+    height: 50px;
+    background-color: white;
+    margin-left: 50px;
+}
+
+#Reponse2{
+   width:300px;
+    height: 50px;
+    background-color: white;
+    margin-left: 50px;
+}
+
+
+.b2{
+   width:500px;
+    height: 300px;
+    background-color:#0C7720 ;
+    border-radius: 50px;
+    margin-left: 750px;
+    margin-top: -310px;
+}
+
+.b2 p{
+  color:White;
+  font-size: 30px;
+  font-family: "Gurajada",sans-serif;
+margin-left: 50px;
+}
+
+#Reponse3{
+   width:400px;
+    height: 200px;
+    background-color: white;
+    margin-left: 50px;
+}
 
 
 
+/*page a-propos*/
+.baniere5{
+  background-image:url(../images/apropos1.png);
+  height: 650px;
+  position: relative;
 
+}
+.filtreb5{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
 
+}
 
+.baniere5 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:400px;
+  margin-left: 30px; 
+}
 
+.baniere5 p{
+  position:absolute;
+  color:white;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-top:500px;
+  margin-left: 30px;}
 
 
 
