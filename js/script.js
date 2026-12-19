@@ -19,7 +19,30 @@
 // =========================================================
 
 // ===== MENU =====
+//--Menu burger--//
+const burger=document.querySelector(".burger");
+const navigation=document.querySelector(".menu")
 
+//--ouverture et fermerture du menu--//
+burger.addEventListener("click", function() {
+    burger.classList.toggle("ouvert");
+    navigation.classList.toggle("ouvert");
+
+    //--mise a jour de l'accessibilité---//
+    const menuOuvert = burger.classList.contains("ouvert");
+    burger.setAttribute("aria-expanded", menuOuvert);
+    burger.setAttribute("aria-label", menuOuvert ? "Fermer le menu" : "Ouvrir le menu");
+})
+
+const liensMenu=document.querySelectorAll(".menu a");
+liensMenu.forEach(function(lien) {
+    lien.addEventListener("click", function() {
+        burger.classList.remove("ouvert");
+        navigation.classList.remove("ouvert");
+        burger.setAttribute("aria-expanded", "false");
+        burger.setAttribute("aria-label", "Ouvrir le menu");
+ });
+});
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 

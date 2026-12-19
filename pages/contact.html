@@ -10,11 +10,19 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png" alt="logo" class="logo">
-
-    <nav aria-label="Menu principal" class="menu-deroulant">
-      <ul>
+ <header class="entete">
+     
+    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png " alt="logo" class="logo">
+    <!--Menu burger-->
+<button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="menu-principal">
+ <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="sr-only"><img src="images/burger-bar.png" width="55" height="55" alt="icone-burger"></a></div>
+    </button>
+</button>
+<nav class="menu" id="menu-principal" aria-label="Étapes de la saison">
+      <ul> 
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -24,8 +32,10 @@
         <li><a href="contact.html" aria-current="page">Contact</a></li>
       </ul>
     </nav>
+     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal"></button>
   </header>
-  <div class="baniere5">
+  <div class="baniere7">
+   <div class="filtreb6"></div>
 <h1>Contact</h1>
 <p>Un projet agricole à diagnostiquer, une étude pédologique ou une collaboration AgriTech ? Écrivez-nous directement.</p>
   </div>
@@ -37,11 +47,11 @@
         <input type="text" id="nomprenom"><br><br>
         <label>Adresse e-mail</label><br>
         <input type="text" id="mail"><br><br>
-        <label>Votre  contact</label><br>
+        <label>Votre  contact </label><br>
         <input type="text" id="contact"><br><br>
         <label>votre demande:</label><br>
         <input type="text" id="demande"><br><br><br>
-        <button type="submit">Envoyer</button>
+        <button type="submit" id="envoye">Envoyer</button>
       </form>
     </div>
 

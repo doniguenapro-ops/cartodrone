@@ -56,4 +56,176 @@ const besoinsCultures = [
 
   // TODO : ajoutez vos cultures ici, avec exactement les mêmes champs et les mêmes unités.
   // N'oubliez pas la virgule entre deux objets du tableau.
+
+ {
+    id: "tomate",
+    nom: "Tomate",
+    nomScientifique: "Solanum lycopersicum",
+    rendementVise: 30,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 120,
+    phosphore: 60,
+    potassium: 120,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    
+  }
+
+   {
+    id: "manioc",
+    nom: "Manioc",
+    nomScientifique: "Manihot esculenta",
+    rendementVise: 25,
+    phMin: 4.5,
+    phMax: 7.0,
+    azote: 80,
+    phosphore: 40,
+    potassium: 80,
+    matiereOrganiqueMin: 1.5,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    
+  }
+
+  {
+    id: "piment",
+    nom: "Piment",
+    nomScientifique: "Capsicum spp.",
+    rendementVise: 15,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 120,
+    phosphore: 60,
+    potassium: 120,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    
+  }
+
+  {
+   id: "gombo",
+    nom: "Gombo",
+    nomScientifique: "Abelmoschus esculentus",
+    rendementVise: 12,
+    phMin: 5.5,
+    phMax: 7.5,
+    azote: 80,
+    phosphore: 40,
+    potassium: 80,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    
+  }
+
+  {
+    id: "aubergine",
+    nom: "Aubergine",
+    nomScientifique: "Solanum melongena",
+    rendementVise: 25,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 120,
+    phosphore: 60,
+    potassium: 120,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+   
+  }
+
+   {
+    id: "riz",
+    nom: "Riz",
+    nomScientifique: "Oryza sativa",
+    rendementVise: 5,
+    phMin: 5.0,
+    phMax: 7.0,
+    azote: 100,
+    phosphore: 40,
+    potassium: 40,
+    matiereOrganiqueMin: 2,
+    textures: ["limoneuse", "limono-argileuse", "argileuse"],
+    aVerifier: true,
+    
+  }
+
+   {
+    id: "cacao",
+    nom: "Cacao",
+    nomScientifique: "Theobroma cacao",
+    rendementVise: 1.5,
+    phMin: 5.0,
+    phMax: 7.0,
+    azote: 60,
+    phosphore: 30,
+    potassium: 60,
+    matiereOrganiqueMin: 3,
+    textures: ["limoneuse", "limono-argileuse", "argilo-limoneuse"],
+    aVerifier: true,
+   
+  }
+
+  {
+    id: "poivron",
+    nom: "Poivron",
+    nomScientifique: "Capsicum annuum",
+    rendementVise: 25,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 120,
+    phosphore: 60,
+    potassium: 120,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+    
+  }
+
+ {
+    id: "moringa",
+    nom: "Moringa",
+    nomScientifique: "Moringa oleifera",
+    rendementVise: 15,
+    phMin: 5.0,
+    phMax: 8.0,
+    azote: 60,
+    phosphore: 30,
+    potassium: 30,
+    matiereOrganiqueMin: 1.5,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+  }
+
+   {
+    id: "papaye",
+    nom: "Papaye",
+    nomScientifique: "Carica papaya",
+    rendementVise: 50,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 150,
+    phosphore: 60,
+    potassium: 180,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,
+   }
+
+    {id: "concombre",
+    nom: "Concombre",
+    nomScientifique: "Cucumis sativus",
+    rendementVise: 25,
+    phMin: 5.5,
+    phMax: 7.0,
+    azote: 100,
+    phosphore: 50,
+    potassium: 100,
+    matiereOrganiqueMin: 2,
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"],
+    aVerifier: true,}
+
 ];

@@ -11,10 +11,18 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png" alt="logo" class="logo">
-
-    <nav aria-label="Menu principal" class="menu-deroulant">
+ <header class="entete">
+     
+    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png " alt="logo" class="logo">
+    <!--Menu burger-->
+<button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="menu-principal">
+ <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="sr-only"><img src="images/burger-bar.png" width="55" height="55" alt="icone-burger"></a></div>
+    </button>
+</button>
+<nav class="menu" id="menu-principal" aria-label="Étapes de la saison">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,7 +34,7 @@
       </ul>
     </nav>
   </header>
-  <div class="baniere4">
+  <div class="baniere5">
     <div class="filtreb4"></div>
 <h1>Recommandation</h1>
 <p>Diagnostic et Conseils de nos experts</p>

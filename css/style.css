@@ -26,44 +26,63 @@
 
 /* ===== EN-TÊTE ET MENU ===== */
 
+/* ===== CONTENU ===== */
+
 body{
   :0px;
 }
-header{
+.entete{
   display: flex;
   flex-direction: row;
+  
  
 }
 
+ a{
+  text-decoration: none;
+ }
+ .menu ul{
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  background-color: rgb(128, 116, 116);
+  width: 1000px;
+  height: 30px ;
+   gap: 20px;
+   border-radius: 50px;
+   margin-left: 100px;
+
+ }
+
+ .menu ul li a{
+  display:inline-block;
+  color:#E9FFE6 ;
+  font-size: 20px;
+  font-family:"Gurajada",sans-serif;}
+ 
 .logo{
   width:90px;
   height: 69px;
 }
 
-
-.menu-deroulant ul{
-  display: flex;
-  justify-content: space-between;
-  flex-direction: row;
-  gap: 20px;
-  list-style: none;
-   margin-left: 300px;
-    background-color:#17161982;
-    padding: 20px;
-    border-radius: 50px;
-}
-
-.menu-deroulant ul li a{
-  color: #E9FFE6;
-  text-decoration: none;
-  font-family: "Gurajada", sans-serif
-
+.burger{
+  display:none;
+  background:none;
+  border:none;
+  cursor:pointer;
+  padding:8px;
 }
 
 .baniere1{
   background-image:url(../images/R2.jpg);
   height: 605px;
   
+}
+.menu1{
+  width: 50px;
+  height: 50px;
+  margin-left: 250px;
+  margin-top: 20px ;
 }
 .filtre1{
   background-color: #ffffffb5;
@@ -158,7 +177,7 @@ header{
   margin-left: 30px;}
 
   .etape3{
-  background-image:url(../images/télécharger1.webp);
+  background-image:url(../images/33.webp);
    width: 597px;
   height: 400px;
   margin-top: 40px;
@@ -193,7 +212,7 @@ header{
 
 
   .etape4{
-  background-image:url(../images/expert1.jpg);
+  background-image:url(../images/22.jpg);
    width: 597px;
   height: 400px;
    margin-top: -400px;
@@ -324,11 +343,11 @@ margin-top: -40px;
 margin-top: -38px;
 }
 
-/*page 3*/
+/*page fosse*/
 
 .baniere3{
   background-image:url(../images/fosse3.jpeg);
-  height: 650px;
+  height: 550px;
   position: relative;
 
 }
@@ -346,7 +365,7 @@ margin-top: -38px;
   color:#E9FFE6;
   font-size: 60px;
   font-family: "poppins",sans-serif;
-  margin-top:400px;
+  margin-top:330px;
   margin-left: 30px; 
 }
 
@@ -355,11 +374,12 @@ margin-top: -38px;
   color:white;
   font-size: 20px;
   font-family: "Gurajada",sans-serif;
-  margin-top:500px;
+  margin-top:410px;
   margin-left: 30px;
   display:flex;
   flex-direction: column;
-  gap:20px 
+  gap:20px;
+
 
 }
 
@@ -458,39 +478,12 @@ margin-top: -40px;
 
 /*page de l'analyse*/
 .baniere4{
-  background-image:url(../images/télécharger2.webp);
-  height: 650px;
+  background-image:url(../images/1.png);
+  height: 550px;
   position: relative;
 
 }
 .filtreb3{
-  position:absolute;
-   bottom: 0;
-  width: 100%;
-  height:40%;
-  background-color:#00000085;
-
-}
-
-.baniere3 h1 {
-   position:absolute;
-  color:#E9FFE6;
-  font-size: 60px;
-  font-family: "poppins",sans-serif;
-  margin-top:400px;
-  margin-left: 30px; 
-}
-
-
-/*page de recommandation*/
-
-.baniere4{
-  background-image:url(../images/expert2.jpg);
-  height: 650px;
-  position: relative;
-
-}
-.filtreb4{
   position:absolute;
    bottom: 0;
   width: 100%;
@@ -505,9 +498,36 @@ margin-top: -40px;
   font-size: 60px;
   font-family: "poppins",sans-serif;
   margin-top:400px;
+  margin-left: 30px; 
+}
+
+
+/*page de recommandation*/
+
+.baniere5{
+  background-image:url(../images/2.png);
+  height: 550px;
+  position: relative;
+
+}
+.filtreb4{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
+
+}
+
+.baniere5 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:400px;
   margin-left: 30px; }
 
-  .baniere4 P{
+  .baniere5 P{
   position:absolute;
   color:white;
   font-size: 20px;
@@ -655,10 +675,12 @@ margin-left: 50px;
 
 
 
+
 /*page a-propos*/
-.baniere5{
-  background-image:url(../images/apropos1.png);
-  height: 650px;
+
+.baniere6{
+  background-image:url(../images/3.png);
+  height: 550px;
   position: relative;
 
 }
@@ -671,7 +693,7 @@ margin-left: 50px;
 
 }
 
-.baniere5 h1 {
+.baniere6 h1 {
    position:absolute;
   color:#E9FFE6;
   font-size: 60px;
@@ -680,7 +702,7 @@ margin-left: 50px;
   margin-left: 30px; 
 }
 
-.baniere5 p{
+.baniere6 p{
   position:absolute;
   color:white;
   font-size: 20px;
@@ -689,8 +711,74 @@ margin-left: 50px;
   margin-left: 30px;}
 
 
+  /*page contact*/
 
-/* ===== CONTENU ===== */
+  .baniere7{
+  background-image:url(../images/4.png);
+  height: 500px;
+  position: relative;
+
+}
+.filtreb6{
+  position:absolute;
+   bottom: 0;
+  width: 100%;
+  height:40%;
+  background-color:#00000085;
+
+}
+
+.baniere7 h1 {
+   position:absolute;
+  color:#E9FFE6;
+  font-size: 60px;
+  font-family: "poppins",sans-serif;
+  margin-top:300px;
+  margin-left: 30px; 
+}
+
+.baniere7 p{
+  position:absolute;
+  color:white;
+  font-size: 20px;
+  font-family: "Gurajada",sans-serif;
+  margin-top:400px;
+  margin-left: 30px;}
+
+  #nomprenom{
+    width:100% ;
+    height:30px;
+    background-color:#888888;
+  }
+  #mail{
+    width:100% ;
+    height:30px;
+    background-color:#888888;
+  }
+  #contact{
+    width:100% ;
+    height:30px;
+    background-color:#888888;
+  }
+  #demande{
+    width:100% ;
+    height:70px;
+    background-color:#888888;
+  }
+
+#envoye{
+  width:100px ;
+    height:30px;
+    background-color:#888888;
+    color:#E9FFE6;
+  font-size: 20px;
+  font-family: "poppins",sans-serif;
+
+}
+
+
+
+
 
 
 /* ===== FORMULAIRES ===== */
@@ -700,3 +788,55 @@ margin-left: 50px;
 
 
 /* ===== RESPONSIVE ===== */
+@media screen and (max-width: 900px){
+ 
+.entete{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:relative;
+}
+
+.burger{
+  display:block;
+  z-index:1001;
+}
+
+/* la navigation fermée*/
+.menu{
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  width:100%;
+  background-color:var(--blanc);
+  z-index:100;
+  box-shadow: 0 5px 10px rgba(0,0,0,0,15);
+}
+
+/* la navigation ouverte*/
+.menu.ouvert{
+  display:block;
+}
+
+.menu ul{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:15px;
+  padding:20px;
+  margin:0;
+  list-style:none;
+  background-color:rgb(128, 116, 116) ;
+  width:150px ;
+  height: 350px;
+}
+
+.menu li {
+  width:100%;
+  text-align:center;
+}
+
+
+
+}

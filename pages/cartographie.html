@@ -10,10 +10,18 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png" alt="logo" class="logo">
- 
-    <nav aria-label="Menu principal" class="menu-deroulant">
+ <header class="entete">
+     
+    <img src="../images/Logo CartoDrone pour l’agriculture de précision.png " alt="logo" class="logo">
+    <!--Menu burger-->
+<button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="menu-principal">
+ <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="sr-only"><img src="images/burger-bar.png" width="55" height="55" alt="icone-burger"></a></div>
+    </button>
+</button>
+<nav class="menu" id="menu-principal" aria-label="Étapes de la saison">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
@@ -24,6 +32,7 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal"></button>
   </header>
 
   <div class="baniere2">
@@ -64,6 +73,9 @@ Calculs agronomiques et spatiaux : Mesurer exactement les surfaces réelles( en 
 <img src="" alt="">
     </div>
 
+     <video controls width="1000"  controls height="600">
+                <source src="../videos/WhatsApp Video 2026-12-16 at 21.40.19.mp4">
+            </video>
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
       planification de la mission, collecte, traitement, carte obtenue et surface.

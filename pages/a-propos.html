@@ -10,9 +10,18 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
+ <header class="entete">
+     
     <img src="../images/Logo CartoDrone pour l’agriculture de précision.png " alt="logo" class="logo">
-    <nav aria-label="Menu principal" class="menu-deroulant">
+    <!--Menu burger-->
+<button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="menu-principal">
+ <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="sr-only"><img src="images/burger-bar.png" width="55" height="55" alt="icone-burger"></a></div>
+    </button>
+</button>
+<nav class="menu" id="menu-principal" aria-label="Étapes de la saison">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -24,14 +33,14 @@
       </ul>
     </nav>
   </header>
-<div class="baniere5">
+<div class="baniere6">
   <div class="filtreb5"></div>
 <h1>Recommandation</h1>
 <p>Allier technologie drone et pedologie pour une agriculture durable</p>
   </div>
 
   <main>
-    <P>Je suis Doniguena Salif, ingénieur agronome spécialisé en agriculture durable et en AgriTech.
+    <P id="present">Je suis Doniguena Salif, ingénieur agronome spécialisé en agriculture durable et en AgriTech.
 Je combine expertise agronomique de terrain et innovation numérique à travers :
 L'AgriTech : L'intégration des technologies digitales  pour moderniser et optimiser la gestion des exploitations agricoles.
 Le fourrage vert hydroponique : La production intensive et hors-sol de fourrage frais à cycle court afin d'offrir aux éleveurs une alimentation animale nutritive, disponible toute l'année et économe en eau.</P>
