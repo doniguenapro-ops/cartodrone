@@ -23,12 +23,12 @@
 const burger=document.querySelector(".burger");
 const navigation=document.querySelector(".menu")
 
-//--ouverture et fermerture du menu--//
+
 burger.addEventListener("click", function() {
     burger.classList.toggle("ouvert");
     navigation.classList.toggle("ouvert");
 
-    //--mise a jour de l'accessibilité---//
+    
     const menuOuvert = burger.classList.contains("ouvert");
     burger.setAttribute("aria-expanded", menuOuvert);
     burger.setAttribute("aria-label", menuOuvert ? "Fermer le menu" : "Ouvrir le menu");
@@ -45,6 +45,24 @@ liensMenu.forEach(function(lien) {
 });
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
+const maÏs=document.querySelector("#maÏs");
+const tomate=document.querySelector("#tomate");
+const manioc=document.querySelector("#manioc");
+const piment=document.querySelector("#piment");
+const gombo=document.querySelector("#gombo");
+const maubergine=document.querySelector("#maubergine");
+const Cacao=document.querySelector("#Cacao");
+const poivron=document.querySelector("#poivron");
+const morenga=document.querySelector("#morenga");
+const papaye=document.querySelector("#papaye");
+const concombre=document.querySelector("#concombre");
+let Reponse1=document.querySelector("#Reponse1");
+let Reponse2=document.querySelector("#Reponse2");
+let Reponse3=document.querySelector("#Reponse3");
+
+
+
+
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====

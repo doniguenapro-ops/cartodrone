@@ -1,28 +1,32 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
+  <meta name="description"
+    content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
   <title>Recommandation — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
- <header class="entete">
-     
+  <header class="entete">
+
     <img src="../images/Logo CartoDrone pour l’agriculture de précision.png " alt="logo" class="logo">
     <!--Menu burger-->
-<button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false" aria-controls="menu-principal">
- <div class="burger-barre" aria-hidden="true"></div>
+    <button class="burger" type="button" aria-label="ouvrir le menu" aria-expanded="false"
+      aria-controls="menu-principal">
       <div class="burger-barre" aria-hidden="true"></div>
       <div class="burger-barre" aria-hidden="true"></div>
-      <div class="sr-only"><img src="images/burger-bar.png" width="55" height="55" alt="icone-burger"></a></div>
+      <div class="burger-barre" aria-hidden="true"></div>
+      <div class="sr-only"><img src="../images/burger-bar.png" width="55" height="55" alt="icone-burger"></a></div>
     </button>
-</button>
-<nav class="menu" id="menu-principal" aria-label="Étapes de la saison">
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Étapes de la saison">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -36,39 +40,39 @@
   </header>
   <div class="baniere5">
     <div class="filtreb4"></div>
-<h1>Recommandation</h1>
-<p>Diagnostic et Conseils de nos experts</p>
+    <h1>Recommandation</h1>
+    <p>Diagnostic et Conseils de nos experts</p>
   </div>
 
   <main>
-  
+
     <h2 id="h2choix">Choisissez une culture</h2>
     <div class="choisissez">
-    <button type="button" id="maÏs"> Maïs</button>
-    <button type="button" id="tomate">Tomate</button>
-    <button type="button" id="manioc"> Manioc</button>
-    <button type="button" id="piment"> Piment</button>
-    <button type="button" id="gombo"> Gombo</button>
-    <button type="button" id="aubergine"> Aubergine</button><br>
-    <button type="button" id="riz"> Riz</button>
-    <button type="button" id="Cacao">Cacao</button>
-    <button type="button" id="poivron"> Poivron</button>
-    <button type="button" id="morenga"> Morenga</button>
-    <button type="button" id="papaye"> Papaye</button>
-    <button type="button" id="concombre">Concombre</button>
-  </div>
-  
-  <div class="b1">
-    <p>La  culture peut marcher</p>
-    <div id="Reponse1"></div>
-    <p>le nombre d’hectares</p>  
-    <div id="Reponse2"></div>
-  </div>
+      <button type="button" id="maÏs"> Maïs</button>
+      <button type="button" id="tomate">Tomate</button>
+      <button type="button" id="manioc"> Manioc</button>
+      <button type="button" id="piment"> Piment</button>
+      <button type="button" id="gombo"> Gombo</button>
+      <button type="button" id="aubergine"> Aubergine</button><br>
+      <button type="button" id="riz"> Riz</button>
+      <button type="button" id="Cacao">Cacao</button>
+      <button type="button" id="poivron"> Poivron</button>
+      <button type="button" id="morenga"> Morenga</button>
+      <button type="button" id="papaye"> Papaye</button>
+      <button type="button" id="concombre">Concombre</button>
+    </div>
 
-  <div class="b2">
-    <p>Quantités d’element à ajouter</p>
-    <div id="Reponse3"></div>
-  </div>
+    <div class="b1">
+      <p>La culture peut marcher</p>
+      <div id="Reponse1"></div>
+      <p>le nombre d’hectares</p>
+      <div id="Reponse2"></div>
+    </div>
+
+    <div class="b2">
+      <p>Quantités d’element à ajouter</p>
+      <div id="Reponse3"></div>
+    </div>
 
     <!-- TODO :
       L'utilisateur choisit une culture. La page lui indique :
@@ -83,4 +87,5 @@
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
